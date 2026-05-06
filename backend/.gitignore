@@ -1,0 +1,17 @@
+.metadata/
+# Maven build folder
+target/
+
+# Logs
+*.log
+
+# Compiled files
+*.class
+
+# Packaged jars (optional, usually not needed in repo)
+*.jar
+
+# Eclipse-specific files
+.project
+.classpath
+.settings/
