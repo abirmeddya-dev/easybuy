@@ -4,6 +4,6 @@ import com.abir.easybuy.product.dto.ProductResponse;
 
 public interface ProductService {
 
-	ProductResponse retrieveProduct(long id);
+	ProductResponse retrieveProduct(String id);
 
 }

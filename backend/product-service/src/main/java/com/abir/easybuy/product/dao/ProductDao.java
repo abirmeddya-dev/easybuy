@@ -1,9 +1,9 @@
 package com.abir.easybuy.product.dao;
 
-import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.mongodb.repository.MongoRepository;
 
 import com.abir.easybuy.product.entity.Product;
 
-public interface ProductDao extends JpaRepository<Product, Long> {
+public interface ProductDao extends MongoRepository<Product, String> {
 
 }

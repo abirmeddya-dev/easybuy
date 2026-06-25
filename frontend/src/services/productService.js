@@ -21,7 +21,7 @@ const apiFetch = async (endpoint, options = {}) => {
 };
 
 export const productService = {
-  getProductById: (id) => apiFetch(`/products/showproducts/${id}`),
+  getProductById: (id) => apiFetch(`/products/${id}`),
   // You can easily add more endpoints here now, e.g.:
   // getAllProducts: () => apiFetch('/products/showproducts'),
 };

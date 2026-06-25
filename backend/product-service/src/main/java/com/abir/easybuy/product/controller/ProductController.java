@@ -17,9 +17,12 @@ public class ProductController {
 	@Autowired
 	ProductService productService;
 	
-    @GetMapping("/showproducts/{id}")
-    public ResponseEntity<ProductResponse> showProduct(@PathVariable long id){
+    @GetMapping("/{id}")
+    public ResponseEntity<ProductResponse> showProduct(@PathVariable String id){
     	ProductResponse productResponse  = productService.retrieveProduct(id);
         return ResponseEntity.ok(productResponse);
     }
+    
+    //@GetMapping
 }
+ 
